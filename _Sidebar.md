@@ -4,8 +4,8 @@
 
 [Notebook Design](Notebook-Design)
 
-[In-Notebook Usage](wiki/In-Notebook-Usage)
+[In-Notebook Usage](In-Notebook-Usage)
 
-[Instructor Usage: Command Line](wiki/Instructor-Usage:-Command-Line)
+[Instructor Usage: Command Line](Instructor-Usage:-Command-Line)
 
-[Gradescope Utilities](wiki/Gradescope-Utilities)
+[Gradescope Utilities](Gradescope-Utilities)
