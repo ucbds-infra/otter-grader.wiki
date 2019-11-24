@@ -1,8 +1,8 @@
-[Documentation](wiki/Documentation)
+[Documentation](Documentation)
 
-[Installation](wiki/installation)
+[Installation](Installation)
 
-[Notebook Design](wiki/Notebook-Design)
+[Notebook Design](Notebook-Design)
 
 [In-Notebook Usage](wiki/In-Notebook-Usage)
 
