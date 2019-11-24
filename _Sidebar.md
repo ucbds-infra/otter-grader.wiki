@@ -6,6 +6,6 @@
 
 [In-Notebook Usage](In-Notebook-Usage)
 
-[Instructor Usage: Command Line](Instructor-Usage-Command-Line)
+[Instructor Usage](Instructor-Usage)
 
 [Gradescope Utilities](Gradescope-Utilities)
